@@ -1,0 +1,543 @@
+.hero_banner{
+    background-image: url("/images/Hero\ banner.png");
+    height: fit-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.banner_bg{
+    background-color: #000000A1;
+    height: fit-content;
+    
+}
+.word{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600 bold;
+    color: white;
+}
+.rip{
+    font-weight: 600 ;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+.link{
+    color: white;
+}
+.styling{
+    background-color: #000000;
+}
+.holding_div{
+    background-color: #00000069;
+    /* margin-top: 20px; */
+}
+.suffer{ background-color: #00000069;
+
+
+}
+.first{
+   
+  font-family: "Playball", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #BF8B1A;
+  font-size: 24px;
+    font-weight: 400;
+}
+.second{
+     font-family: "Open Sans", sans-serif;
+     font-optical-sizing: auto;
+
+ font-weight: 600 ;  
+ color: white;  
+
+}
+.third{
+   
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+  color: white;
+ 
+    
+}
+.chefs{
+    /* height: 100vh; */
+    /* background-color: green; */
+    margin: 0px;
+    padding: opx;
+    justify-content: center;
+    display: flex;
+    padding-top: 70px;
+}
+.chefs_main{
+    /* background-color: red; */
+    /* width: 90%; */
+    margin: 0px;
+    padding: 0px;
+    /* height: fit-content; */
+}
+.second_s{
+     font-family: "Open Sans", sans-serif;
+     font-optical-sizing: auto;
+
+ font-weight: 600 ;  
+ color: black;  
+
+ font-weight: bold;
+
+}
+.third_s{
+   
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+  color: black;
+  /* width: 60%; */
+  
+ 
+    
+}
+.f_border{
+    border: #8D5748 solid 1px ;
+    padding-right: 0px;
+    background-color: white;
+    
+
+
+    height: fit-content; 
+    width: fit-content;
+    position: absolute;
+    left: 25%;
+    top: 15%;
+   
+}
+.chefs_right{
+/* 
+    background-image: url("images/burger.png"); */
+    /* background-repeat: no-repeat; */
+    /* background-color: blue; */
+    /* background-size: contain; */
+    /* display: flex; */
+     position: relative;
+   
+}
+.food_soul{
+    background-image: url("/images/Rectangle\ 4.png");
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.food_overlay{
+    background-color: #00000063;
+    height: inherit;
+}
+.icon{
+    border: 5px white solid;
+    border-radius: 50%;
+}
+.soul{
+    color: white;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+}
+.s_chips{
+    height: 100vh;
+    /* background-color: red; */
+}
+.beauty{
+    color: #BF8B1A;
+}
+.fifth{
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    color: #000000;
+    
+}
+.sixth{
+     font-family: "Open Sans", sans-serif;
+    color: #000000B2;
+
+}
+.mfs{
+    
+     font-family: "Open Sans", sans-serif;
+     color: #BF8B1AB2;  
+     background-color: #FFFFFF;
+     border: 1px #BF8B1AB2 solid;
+
+}
+.dollar{
+    color: #000000;
+     font-family: "Open Sans", sans-serif;
+     font-weight: 600;
+    
+}
+.s_border{
+    background-color: white;
+    border: 1px #BF8B1AB2 solid;
+
+    
+    
+}
+.my_chips{
+    background-image: url("/images/chips.png");
+    background-repeat: no-repeat;
+    background-position: right;
+}
+.the_menu{
+    height: fit-content;
+   
+}
+.the_s_menu{
+    background-color:#000000E0;
+    height: 25vh;
+    
+}  
+.stars{
+     
+  font-family: "Playball", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #BF8B1A;
+  font-size: 24px;
+  
+  
+}
+.starters{
+  
+    height: fit-content;
+}
+.deal{
+   
+    display: flex;
+    
+}
+.main{
+ 
+    border: 1px solid #000000;
+    width: fit-content;
+    
+}
+
+.t_border{
+      width: 45%;
+     font-family: "Open Sans", sans-serif;
+     color: black;  
+     background-color: #FFFFFF;
+     border: 1px #BF8B1AB2 solid;
+}
+.five{
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    color: #000000;
+    font-size: 18px;
+    width: fit-content;
+    /* background-color: red; */
+    width: fit-content;
+    
+}
+.now{
+    color: #BF8B1A;
+     font-family: "Open Sans", sans-serif;
+     font-weight: 400;
+}
+.move{
+    /* width: 100% ; */
+    /* background-color: red; */
+    /* height: 20vh;
+    position: relative;
+    animation: slide 3s infinite alternate linear ;
+}
+@keyframes slide{
+    from{ left:0; }
+    to{ left:100px} */
+}
+.reservations{
+    /* background-color: blue; */
+    height: fit-content;
+    background-image: url("/images/reservationimg.png");
+    /* background-repeat: no-repeat; */
+
+}
+.r_overlay{
+    background-color:#00000091;
+    height: inherit;
+}
+
+.time{
+        width: 45%;
+     font-family: "Open Sans", sans-serif;
+     color: black;  
+     background-color: #FFFFFF;
+     border: 1px #BF8B1AB2 solid;
+}
+    
+
+.reserve{
+    background-color: #BF8B1A99;
+    color: white;
+    padding: 5px 20px;
+    border: 1px #BF8B1AA6 solid;
+}
+.reserves{
+    border: 1px #BF8B1AA6 solid;
+   
+    
+    background-color: transparent;
+    color: white;
+   
+}
+
+
+.footer{
+    background-color: #000000;
+    height:fit-content
+}
+
+
+
+
+.address{
+   
+    width: fit-content;
+}
+.weird{
+    
+     font-family: "Open Sans", sans-serif;
+    font-weight: 400 ;
+    color: white;
+}
+.type{
+    border: 1px solid ;
+    border-color: transparent;
+    background-color: #BF8B1A8A;
+    color: white;
+    width: 30%;
+    
+}
+
+
+
+.hero_banner_about{
+    
+       background-image: url("/images/about_banner.png");
+       background-repeat: no-repeat;
+       height: fit-content;
+       background-size: cover;
+       height: 70vh;
+}
+.banner_bg_about{
+    height: inherit;
+     background-color: #000000A1;
+}
+.about_burger{
+    background-image: url("/images/burger_about.png");
+   
+    background-repeat: no-repeat;
+     height: 85vh;
+    /* width: fit-content;  */
+    /* position: relative;  */
+   
+    
+}
+
+.blimp{
+    /* position: absolute; */
+    /* left: 50%;
+    top: 15%; */
+    border: 1px solid #8D5748;
+    
+}
+
+
+.mission{
+    border: 1px solid whitesmoke;
+    border-radius: 2%;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    
+}
+.line{
+    color: #BF8B1AA6;
+    width: 90%;
+    height: 2%;
+}
+.john{
+   
+    height: fit-content
+
+}
+.Benson{
+  
+    width: fit-content;
+
+    
+
+
+}
+.rejoice{
+   
+    width: 100%;
+}
+
+.steve{
+  
+    background-image: url("/images/jamescooper.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:fit-content;
+}
+.steve_overlay{
+    background-color: #0000009E;
+    height: fit-content;
+}
+.component{
+    color: red;
+    background-color: red;
+    border-radius: 50%;
+}
+.components{
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+}
+.client{
+     font-weight: 700 ;
+    font-family: "Open Sans", sans-serif;
+    color: #BF8B1A;
+    
+}
+.say{
+     font-weight: 400 ;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+.guy{
+   
+    height: fit-content;
+}
+.dishes{
+   
+    height: fit-content;
+}
+
+.mfs1{
+    width: fit-content;
+     font-family: "Open Sans", sans-serif;
+     color: #BF8B1AB2;  
+     background-color: #FFFFFF;
+     border: 1px #BF8B1AB2 solid;
+
+}
+.venue{
+  
+    height: fit-content
+}
+.venue1{
+    background-color:#000000;
+    height:fit-content
+}
+.soul1{
+    color: white;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+}
+.underline-input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    color: white;
+}
+.name{
+    color: white;
+    display: block;
+    margin-bottom: 3px;
+
+}
+.underline-input1{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    color: white;
+}
+.name1{
+    
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+
+}
+.reserve1{
+    
+
+    background-color:#ECB358;
+    color: white;
+    /* padding: 5px 25px; */
+    border: 1px #BF8B1AA6 solid;
+    width: fit-content;
+
+}
+.suit{
+    width: 650px;
+    height: 486px;
+}
+
+
+
+
+/* White-color toggler icon */
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Animation classes */
+.animate-menu {
+  transform-origin: top;
+  transition: transform 0.35s ease;
+  transform: scaleY(0);
+}
+
+.animate-menu.show {
+  transform: scaleY(1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
